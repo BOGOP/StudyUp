@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyUp — Каталог курсів</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav style="background: rgba(240, 246, 252, 0.95); position: sticky;">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">
+      <div class="logo-icon">🎓</div>
+      Study<span>Up</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="courses.html" style="color: var(--blue);">Курси</a></li>
+      <li><a href="#">Як це працює</a></li>
+      <li><a href="#">Відгуки</a></li>
+      <li><a href="#">Викладачі</a></li>
+      <li><a href="#">Про нас</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="auth.html" class="nav-login">Увійти</a>
+      <a href="dashboard.html" class="btn btn-primary nav-btn">Особистий кабінет</a>
+    </div>
+  </div>
+</nav>
+
+<section class="courses" style="padding-top: 40px; min-height: 80vh;">
+  <div class="container">
+    
+    <div class="courses-header" style="flex-direction: column; align-items: flex-start; text-align: left; margin-bottom: 30px;">
+      <span class="section-label">Навчальні програми</span>
+      <h1 style="font-size: 2.8rem; margin-top: 10px; margin-bottom: 20px;">Обери свій напрямок</h1>
+      
+      <div class="filter-tabs">
+        <button class="filter-tab active">Всі курси</button>
+        <button class="filter-tab" onclick="location.href='course-details.html?id=python'">Програмування</button>
+        <button class="filter-tab" onclick="location.href='course-details.html?id=design'">Дизайн</button>
+        <button class="filter-tab" onclick="location.href='course-details.html?id=math'">Математика</button>
+        <button class="filter-tab" onclick="location.href='course-details.html?id=marketing'">Маркетинг</button>
+        <button class="filter-tab" onclick="location.href='course-details.html?id=english'">Мови</button>
+      </div>
+    </div>
+    
+    <div class="courses-grid">
+      
+      <div class="course-card">
+        <a href="course-datails.html" style="text-decoration: none; color: inherit; display: block;">
+          <div class="course-card-top">
+            <div class="course-icon-minimal">💻</div>
+            <div class="course-rating">⭐ 4.9</div>
+          </div>
+          <h3 class="course-title">Python для початківців</h3>
+          <p class="course-desc">Опануй найпопулярнішу мову програмування з нуля.</p>
+          <div class="course-meta">
+            <span>📚 28 уроків</span>
+            <span>⏱ 15 годин</span>
+          </div>
+          <div class="course-footer">
+            <div class="course-level-minimal">Рівень: Початковий</div>
+          </div>
+        </a>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-top">
+          <div class="course-icon-minimal">🎨</div>
+          <div class="course-rating">⭐ 4.8</div>
+        </div>
+        <h3 class="course-title">UI/UX-дизайн у Figma</h3>
+        <p class="course-desc">Навчись створювати сучасні, красиві та зручні інтерфейси. Від прототипів до макетів.</p>
+        <div class="course-meta">
+          <span>📚 32 уроки</span>
+          <span>⏱ 22 години</span>
+        </div>
+        <div class="course-footer">
+          <div class="course-level-minimal">Рівень: Середній</div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-top">
+          <div class="course-icon-minimal">📐</div>
+          <div class="course-rating">⭐ 4.7</div>
+        </div>
+        <h3 class="course-title">Вища математика</h3>
+        <p class="course-desc">Математичний аналіз, лінійна алгебра та теорія ймовірностей. Базовий курс.</p>
+        <div class="course-meta">
+          <span>📚 45 уроків</span>
+          <span>⏱ 30 годин</span>
+        </div>
+        <div class="course-footer">
+          <div class="course-level-minimal">Рівень: Високий</div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-top">
+          <div class="course-icon-minimal">🌐</div>
+          <div class="course-rating">⭐ 4.9</div>
+        </div>
+        <h3 class="course-title">Frontend: HTML, CSS, JS</h3>
+        <p class="course-desc">Створюй сучасні веб-сайти. Зверстай своє перше портфоліо та додай інтерактивність.</p>
+        <div class="course-meta">
+          <span>📚 40 уроків</span>
+          <span>⏱ 28 годин</span>
+        </div>
+        <div class="course-footer">
+          <div class="course-level-minimal">Рівень: Початковий</div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-top">
+          <div class="course-icon-minimal">🗣️</div>
+          <div class="course-rating">⭐ 4.6</div>
+        </div>
+        <h3 class="course-title">Англійська для IT</h3>
+        <p class="course-desc">Прокачай технічну лексику, навчись проходити співбесіди англійською.</p>
+        <div class="course-meta">
+          <span>📚 20 уроків</span>
+          <span>⏱ 12 годин</span>
+        </div>
+        <div class="course-footer">
+          <div class="course-level-minimal">Рівень: Середній</div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-top">
+          <div class="course-icon-minimal">📊</div>
+          <div class="course-rating">⭐ 4.8</div>
+        </div>
+        <h3 class="course-title">Data Science та Аналітика</h3>
+        <p class="course-desc">Робота з великими даними. Основи SQL, Pandas, Matplotlib та побудова моделей.</p>
+        <div class="course-meta">
+          <span>📚 50 уроків</span>
+          <span>⏱ 40 годин</span>
+        </div>
+        <div class="course-footer">
+          <div class="course-level-minimal">Рівень: Високий</div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-top">
+          <div class="course-icon-minimal">📈</div>
+          <div class="course-rating">⭐ 4.7</div>
+        </div>
+        <h3 class="course-title">Digital Маркетинг</h3>
+        <p class="course-desc">SMM, SEO, таргетована реклама та воронки продажів. Просування продуктів.</p>
+        <div class="course-meta">
+          <span>📚 25 уроків</span>
+          <span>⏱ 18 годин</span>
+        </div>
+        <div class="course-footer">
+          <div class="course-level-minimal">Рівень: Початковий</div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-top">
+          <div class="course-icon-minimal">🧊</div>
+          <div class="course-rating">⭐ 4.5</div>
+        </div>
+        <h3 class="course-title">3D-моделювання у Blender</h3>
+        <p class="course-desc">Створення 3D-об'єктів, налаштування освітлення, текстурування та анімація.</p>
+        <div class="course-meta">
+          <span>📚 35 уроків</span>
+          <span>⏱ 25 годин</span>
+        </div>
+        <div class="course-footer">
+          <div class="course-level-minimal">Рівень: Середній</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer-minimal" style="margin-top: 40px;">
+  <div class="container">
+    <div class="footer-bottom">
+      <a href="../index.html" class="nav-logo">
+        <div class="logo-icon">🎓</div>
+        Study<span>Up</span>
+      </a>
+      <p>© 2026 StudyUp. Всі права захищені.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

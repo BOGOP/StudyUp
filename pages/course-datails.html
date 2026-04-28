@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Деталі курсу — StudyUp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="bg-pale">
+
+<nav style="background: rgba(240, 246, 252, 0.95); position: sticky;">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">
+      <div class="logo-icon">🎓</div>
+      Study<span>Up</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="courses.html" style="color: var(--blue);">Курси</a></li>
+      <li><a href="dashboard.html">Мій кабінет</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="btn btn-primary nav-btn">Особистий кабінет</a>
+    </div>
+  </div>
+</nav>
+
+<header class="course-detail-hero">
+  <div class="container">
+    <a href="courses.html" class="back-link">← Назад до каталогу</a>
+    <div class="course-detail-header-content">
+      <div class="course-icon-large" id="course-icon">💻</div>
+      <div class="course-header-text">
+        <div class="course-badges">
+          <span class="badge" id="course-level">Рівень: Початковий</span>
+          <span class="badge highlight" id="course-rating">⭐ 4.9 (312 відгуків)</span>
+        </div>
+        <h1 id="course-title">Python для початківців</h1>
+        <p id="course-short-desc">Опануй найпопулярнішу мову програмування з нуля: змінні, функції, ООП та створення першого Telegram-бота.</p>
+        <div class="course-meta-large">
+          <span id="course-lessons">📚 28 уроків</span>
+          <span id="course-duration">⏱ 15 годин</span>
+          <span id="course-students">👥 1 240 студентів</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="course-detail-body">
+  <div class="container course-layout">
+    
+    <div class="course-main-content">
+      <h3>Про курс</h3>
+      <p id="course-full-desc">Цей курс ідеально підходить для тих, хто ніколи не програмував. Ви почнете з самих низів, зрозумієте логіку написання коду, і крок за кроком дійдете до створення власних додатків. Ми фокусуємося на практиці: мінімум нудної теорії, максимум реальних задач.</p>
+      
+      <h3 style="margin-top: 40px;">Що ви вивчите</h3>
+      <ul class="learning-list" id="course-what-you-learn">
+        <li>Базовий синтаксис та типи даних Python</li>
+        <li>Робота з циклами, умовами та функціями</li>
+        <li>Основи об'єктно-орієнтованого програмування (ООП)</li>
+        <li>Взаємодія з файлами та зовнішніми бібліотеками</li>
+      </ul>
+
+      <h3 style="margin-top: 40px;">Програма курсу</h3>
+      <div class="syllabus" id="course-syllabus">
+        <div class="syllabus-item">
+          <button class="syllabus-btn">Модуль 1: Вступ до Python <span class="arrow">▼</span></button>
+          <div class="syllabus-content">
+            <p>Урок 1: Встановлення середовища (15 хв)</p>
+            <p>Урок 2: Змінні та типи даних (25 хв)</p>
+            <p>Урок 3: Оператори та математика (20 хв)</p>
+          </div>
+        </div>
+        <div class="syllabus-item">
+          <button class="syllabus-btn">Модуль 2: Керуючі конструкції <span class="arrow">▼</span></button>
+          <div class="syllabus-content">
+            <p>Урок 4: Умови if/else (30 хв)</p>
+            <p>Урок 5: Цикли for та while (40 хв)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="course-sidebar">
+      <div class="sidebar-card">
+        <button class="btn btn-primary btn-full" style="padding: 16px; font-size: 1.1rem;">Почати навчання зараз</button>
+        <p class="sidebar-note">Доступ до матеріалів залишається назавжди</p>
+        
+        <hr class="sidebar-divider">
+        
+        <div class="author-block">
+          <p class="author-title">Викладач курсу</p>
+          <div class="author-info">
+            <div class="author-avatar" id="author-avatar">ВД</div>
+            <div>
+              <div class="author-name" id="author-name">Василь Демиденко</div>
+              <div class="author-role" id="author-role">Senior Python Developer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+<script src="../script.js" defer></script>
+</body>
+</html>

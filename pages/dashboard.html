@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyUp — Особистий кабінет</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="dashboard-body">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <a href="../index.html" class="nav-logo">
+      <div class="logo-icon">🎓</div>
+      Study<span>Up</span>
+    </a>
+  </div>
+  
+  <ul class="sidebar-menu">
+    <li><a href="#" class="active">📚 Моє навчання</a></li>
+    <li><a href="courses.html">🌐 Каталог курсів</a></li>
+    <li><a href="#">🏆 Рейтинг</a></li>
+    <li><a href="#">📜 Сертифікати</a></li>
+    <li><a href="#">⚙️ Налаштування</a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    <div class="user-mini">
+      <div class="user-avatar">ДС</div>
+      <div class="user-info">
+        <span class="user-name">Денис</span>
+        <span class="user-role">Студент</span>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="dashboard-main">
+  
+  <header class="dashboard-header">
+    <h2>Привіт, Денис! 👋</h2>
+    <div class="header-actions">
+      <button class="icon-btn">🔔</button>
+    </div>
+  </header>
+
+  <div class="dashboard-grid">
+    
+    <div class="dash-card primary-course">
+      <div class="card-header">
+        <h3>Продовжити навчання</h3>
+      </div>
+      <div class="active-course-content">
+        <div class="course-icon-minimal">💻</div>
+        <div class="active-course-info">
+          <h4>Python для початківців</h4>
+          <p>Модуль 3: Об'єктно-орієнтоване програмування</p>
+          
+          <div class="progress-wrap">
+            <div class="progress-labels">
+              <span>Прогрес</span>
+              <span>68%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 68%;"></div>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn btn-primary">Продовжити</a>
+      </div>
+    </div>
+
+    <div class="dash-card side-tasks">
+      <div class="card-header">
+        <h3>Найближчі завдання</h3>
+      </div>
+      <ul class="task-list">
+        <li class="task-item">
+          <span class="task-icon">📝</span>
+          <div class="task-text">
+            <span class="task-title">Практична робота №2</span>
+            <span class="task-deadline">До завтра, 23:59</span>
+          </div>
+        </li>
+        <li class="task-item">
+          <span class="task-icon">▶️</span>
+          <div class="task-text">
+            <span class="task-title">Переглянути вебінар</span>
+            <span class="task-deadline">Сьогодні, 18:00</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</main>
+<script src="../script.js" defer></script>
+
+</body>
+</html>
